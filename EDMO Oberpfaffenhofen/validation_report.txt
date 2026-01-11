@@ -1,0 +1,1 @@
+EDMO: Rwy has Approach lights, but missing REIL at displaced threshold end (warning only)
